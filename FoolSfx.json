@@ -1,0 +1,12 @@
+{
+  "id": "FoolSfx",
+  "name": "老北京愚者 FoolSfx",
+  "author": "you",
+  "description": "把「哇 / 啾 / 叽」三个旋律音效换成自定义音频；三种旋律集齐后播放第四段长音频；打牌时自动掐掉背景音乐，播完或结束回合即刻接回。",
+  "version": "0.2.0",
+  "min_game_version": "0.113.0",
+  "has_pck": false,
+  "has_dll": true,
+  "affects_gameplay": false,
+  "dependencies": []
+}
