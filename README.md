@@ -1,5 +1,8 @@
 # 老北京愚者 · FoolSfx
 
+> **下载：** [FoolSfx-v0.2.0.zip](https://github.com/XIAOER0129/FoolSfx/releases/download/v0.2.0/FoolSfx-v0.2.0.zip) （约 4 MB，含 dll + 4 个 wav + 说明）
+
+
 《杀戮尖塔 2》角色「愚者」(The Fool) 的音效替换 Mod。
 把游戏原版的 **哇 / 啾 / 叽** 三个旋律音效换成《门楼》片段，并加上一整套按回合、按场景联动的播放逻辑。
 
